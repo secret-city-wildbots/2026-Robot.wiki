@@ -70,4 +70,6 @@ Choosing an architecture **early in the season** ensures your code is:
 
 🏆 **Command-Based** is what we chose to go with for our project.
 
+Please see the [support documents](https://github.com/secret-city-wildbots/2026-Robot/wiki/Home/_edit#support-documents) for more detail on the Command-Based structure.
+
 </details>
