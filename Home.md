@@ -6,6 +6,10 @@ This repository has been created to help structure and facilitate our goal for t
 
 Develop clean and reliable code that allows us to drive a swerve drive base with excellent accuracy and smoothness.
 
+## Support Documents
+
+[4265 - Coding Practices.pptx](https://github.com/user-attachments/files/22651413/4265.-.Coding.Practices.pptx)
+
 ## Backlog Items
 
 - ✅ Define Code Architecture
