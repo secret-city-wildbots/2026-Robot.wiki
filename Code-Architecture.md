@@ -59,17 +59,21 @@ Uses a **modular, object-oriented approach**. Subsystems define robot hardware, 
 ---
 
 <details>
-<summary>✅ Conclusion</summary>
+<summary>🏆 Robot Architecture Selection</summary> 
 
-Choosing an architecture **early in the season** ensures your code is:
-
-- Easier to maintain and debug  
-- Safer to modify  
-- Collaboration-friendly  
-- Reliable under competition stress  
-
-🏆 **Command-Based** is what we chose to go with for our project.
+**Command-Based** is what we chose to go with for our project.
 
 Please see the [Support Documents](https://github.com/secret-city-wildbots/2026-Robot/wiki#support-documents) for more detail on the Command-Based structure.
+
+</details>
+
+---
+
+<details>
+<summary>📁 Code Tree Structure</summary> 
+
+Below is an example tree structure we should follow:
+
+<img width="486" height="696" alt="image" src="https://github.com/user-attachments/assets/975ffdc5-13d4-40ae-9771-718c151c5190" />
 
 </details>
