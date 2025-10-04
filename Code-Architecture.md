@@ -1,7 +1,6 @@
 # 🤖 Robot Architecture: Why It Matters
 
-<details>
-<summary>⚡ Why deciding on an architecture matters</summary>
+### ⚡ Why deciding on an architecture matters
 
 Choosing a clear architecture **before coding** is essential for building maintainable, reliable, and reusable robot software. Key reasons include:
 
@@ -11,8 +10,6 @@ Choosing a clear architecture **before coding** is essential for building mainta
 - **Reliability at Competitions** – A clean structure helps prevent last-minute competition disasters  
 - **Readable Code** – Others can easily follow your code and understand what your robot does  
 - **Reusable Code** – Good code can be brought back between seasons without needing a full rewrite
-
-</details>
 
 ---
 
