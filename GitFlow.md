@@ -9,7 +9,7 @@ GitFlow is a Git branching model that involves multiple primary branches and fea
 - ✅ Good for versioned software code (if we need to revert changes or go back to an earlier version, this makes it easy to do)  
 
 📖 Here is a good [read](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow) on GitFlow by **Atlassian**.  
-Now, GitFlow in its entirety may be overkill, but we can use many of its principles.  
+Now, GitFlow in its entirety may be overkill, but we can use many of its principles. See our [support document](https://github.com/secret-city-wildbots/2026-Robot/wiki#support-documents) for details on GitFlow.  
 
 ---
 
@@ -28,5 +28,3 @@ Now, GitFlow in its entirety may be overkill, but we can use many of its princip
 ## Hotfix Branches
 - **Hotfix** – Used to quickly patch production releases  
   - Perfect for urgent fixes during competitions.  
-
-See our [support document](https://github.com/secret-city-wildbots/2026-Robot/wiki#support-documents) for details on GitFlow.
