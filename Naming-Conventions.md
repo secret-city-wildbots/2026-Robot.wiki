@@ -9,13 +9,13 @@ This document outlines recommended naming and structuring conventions for FRC ro
 
 These conventions cover three main areas:  
 
-1. **🤖 General Coding Principles** - General naming conventions
+1. **🤖 General Naming Principles** - Names that make sense.
 1. **🔧 Hardware Naming** – Naming motors, sensors, and other robot hardware.  
 2. **💻 Command Naming** – Naming commands and command groups for robot actions.  
 3. **🧩 Subsystem Naming** – Naming subsystem classes and instances that represent mechanisms.
 
 <details>
-<summary> 🤖 General Coding Principles </summary>
+<summary> 🤖 General Naming Principles </summary>
 
 ### Be descriptive not cryptic
 - ✅ `leftShooterMotor`  
