@@ -28,3 +28,5 @@ Now, GitFlow in its entirety may be overkill, but we can use many of its princip
 ## Hotfix Branches
 - **Hotfix** – Used to quickly patch production releases  
   - Perfect for urgent fixes during competitions.  
+
+See our [support document](https://github.com/secret-city-wildbots/2026-Robot/wiki#support-documents) for details on GitFlow.
