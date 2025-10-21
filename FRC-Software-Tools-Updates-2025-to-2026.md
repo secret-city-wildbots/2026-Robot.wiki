@@ -94,7 +94,8 @@ Follow the instructions below in order to get the latest version of RHC.
 2. After you open it, find the About tab at the top and open it.
 3. Click "Check for Updates" and if you are able to download the newest version press "Download Update".
 
-## Installing Git / TortoiseGit
+## Installing Git / TortoiseGit / Sourcetree 
+
 ### Git
 
 ### New Systems (Never installed before)
@@ -111,8 +112,18 @@ In order to update Git you want to first open Git Bash, and paste in the command
 
 ### New Systems (Never installed before) & Existing Systems
 
-To install TortoiseGit you can easily find their download page [here](https://tortoisegit.org/download/) and the direct x64 download [here](https://tortoisegit.org/download/) it is .msi but its basically the same as an .exe
+To install TortoiseGit you can easily find their download page [here](https://tortoisegit.org/download/) and the direct x64 download [here](https://tortoisegit.org/download/) it is .msi but it will run the same as an .exe
 
 ### Existing Systems (Older version of TortoiseGit, and you need to update)
 
 To update Tortoise get you want to press **Win+R** (hold windows key and R) and enter "TortoiseGitProc.exe" into the dialogue box. When this opens at the bottom left you can check for updates and update to the newest version from there. Or, you can just install TortoiseGit again through the links above and it will automatically  delete your previous installation of TortoiseGit.
+
+***
+
+### Sourcetree
+
+### New Systems & Existing
+
+To install Sourcetree you can follow this link [here](https://www.sourcetreeapp.com/download-archives), scroll down to "Windows" and install the latest version. 
+
+If you already have it, to update there will be a little flag at the top right to update to the latest verison.
