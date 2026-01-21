@@ -126,4 +126,8 @@ To update Tortoise get you want to press **Win+R** (hold windows key and R) and 
 
 To install Sourcetree you can follow this link [here](https://www.sourcetreeapp.com/download-archives), scroll down to "Windows" and install the latest version. 
 
-If you already have it, to update there will be a little flag at the top right to update to the latest verison.
+If you already have it, to update there will be a little flag at the top right to update to the latest version.
+
+***
+
+### Limelight Hardware Manager 
