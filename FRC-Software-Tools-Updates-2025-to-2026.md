@@ -131,3 +131,9 @@ If you already have it, to update there will be a little flag at the top right t
 ***
 
 ### Limelight Hardware Manager 
+
+# New Systems & Existing
+
+To install Limelight Hardware Manager you can go [here](https://docs.limelightvision.io/docs/resources/downloads) and it should be the top link.
+
+If you already have it, you can check the app for an update or go to the link and see if your version matches the newest one.
