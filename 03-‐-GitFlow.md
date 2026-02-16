@@ -32,8 +32,7 @@ Now, GitFlow in its entirety may be overkill, but we can use many of its princip
 ## How We Do Branching/Merging For Code Changes
 
 1. Checkout the primary development branch and ensure it is up-to-date
-   * `git checkout develop`
-   * `git fetch --prune --tags`
+   * `git checkout dev`
    * `git pull`
 2. Create a new branch for your code changes, prefix it with `feat/`
    * `git checkout -b feat/new-thing`
