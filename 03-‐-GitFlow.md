@@ -28,3 +28,31 @@ Now, GitFlow in its entirety may be overkill, but we can use many of its princip
 ## Hotfix Branches
 - **Hotfix** – Used to quickly patch production releases  
   - Perfect for urgent fixes during competitions.  
+
+## How We Do Branching/Merging For Code Changes
+
+1. Checkout the primary development branch and ensure it is up-to-date
+   * `git checkout develop`
+   * `git fetch --prune --tags`
+   * `git pull`
+2. Create a new branch for your code changes, prefix it with `feat/`
+   * `git checkout -b feat/new-thing`
+   * Never push changes to another person's branch without coordinating with them first
+3. Write new code, commit it, push it
+   * `git add ./file_that_i_changed.py`
+   * `git commit -m 'Why I changed a thing'`
+   * `git push -u origin feat/new-thing`
+4. While developing, occasionally rebase on the primary development branch to pick up others' changes
+   * `git checkout develop`
+   * `git fetch --prune --tags`
+   * `git pull`
+   * `git checkout feat/new-thing`
+   * `git rebase develop`
+   * `git push --force-with-lease`
+5. When finished developing, squash your commits into 1-2 organized commits if necessary
+   * Say you have (10) messy commits beyond `develop` and you want (2) organized ones
+     * `git rebase -i HEAD~10`
+     * Use your text editor to manage how commits get squashed together
+     * `git push --force-with-lease`
+   * https://thoughtbot.com/blog/git-interactive-rebase-squash-amend-rewriting-history
+6. Log into GitHub and create a Pull Request for your branch
