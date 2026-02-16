@@ -41,6 +41,7 @@ Now, GitFlow in its entirety may be overkill, but we can use many of its princip
    * `git add ./file_that_i_changed.py`
    * `git commit -m 'Why I changed a thing'`
    * `git push -u origin feat/new-thing`
+      * You only need the `-u origin feat/new-thing` on the first push up to GitHub and then you can just use `git push`
 4. While developing, occasionally rebase on the primary development branch to pick up others' changes
    * `git checkout develop`
    * `git fetch --prune --tags`
