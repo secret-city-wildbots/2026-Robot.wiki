@@ -42,12 +42,11 @@ Now, GitFlow in its entirety may be overkill, but we can use many of its princip
    * `git commit -m 'Why I changed a thing'`
    * `git push -u origin feat/new-thing`
       * You only need the `-u origin feat/new-thing` on the first push up to GitHub and then you can just use `git push`
-4. While developing, occasionally rebase on the primary development branch to pick up others' changes
-   * `git checkout develop`
-   * `git fetch --prune --tags`
+4. While developing, occasionally rebase on the primary dev branch to pick up others' changes on dev that were merged in after you branched off of it
+   * `git checkout dev`
    * `git pull`
    * `git checkout feat/new-thing`
-   * `git rebase develop`
+   * `git rebase dev`
    * `git push --force-with-lease`
 5. When finished developing, squash your commits into 1-2 organized commits if necessary
    * Say you have (10) messy commits beyond `develop` and you want (2) organized ones
